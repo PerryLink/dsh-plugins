@@ -43,7 +43,7 @@
 | 仓库 | 它做什么 · 关键差异 |
 |---|---|
 | [dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) | 把新建、检查、测试、提交、升级收成一个 dsh-dev 入口，按流程分发给家族里的各专用命令；包名与命令名分开以免重名 |
-| [dsh-plugin-devtools](https://github.com/PerryLink/dsh-plugin-devtools) | 把 start、ready、tools、dev 四个小 CLI 收成一套命令家族，覆盖插件开发全程；本身不是运行时插件，也不做评分、排名与认证 |
+| [dsh-plugin-devtools-archive](https://github.com/PerryLink/dsh-plugin-devtools-archive) | 已归档：原把 start、ready、tools、dev 四个小 CLI 收成一套命令家族，覆盖插件开发全程；本身不是运行时插件，也不做评分、排名与认证 |
 | [dsh-plugin-start](https://github.com/PerryLink/dsh-plugin-start) | 给一个包名即写出符合当前规范的最小插件骨架，含 package.json 与 cordis.patch.yml；只生成文件，不装依赖、不启宿主、不发布 |
 | [dsh-plugin-tools](https://github.com/PerryLink/dsh-plugin-tools) | 列出、诊断 DSH 开发工具并打印可直接执行的安装命令；它自己从不安装或更新，也不做包审计与评分 |
 | [dsh-scaffold](https://github.com/PerryLink/dsh-scaffold) | 把 20+ 插件重复手写的 Provider seam、审批门与 sanitize/pricing/judge 抽成共享 TypeScript 包；零运行时依赖 |
@@ -261,6 +261,10 @@ Phocinae（斑海豹）是独立的一条决策线：百 M 级非生成式模型
 | [dsh-plugin-upgrade](https://github.com/PerryLink/dsh-plugin-upgrade) | [dsh-codemod](https://github.com/PerryLink/dsh-codemod) |
 | [dsh-plugin-upgrade-015](https://github.com/PerryLink/dsh-plugin-upgrade-015) | [dsh-codemod](https://github.com/PerryLink/dsh-codemod)（该升级包已退役） |
 | [dsh-plugin-upgrade-016](https://github.com/PerryLink/dsh-plugin-upgrade-016) | [dsh-codemod](https://github.com/PerryLink/dsh-codemod)（该升级包已退役） |
+| [dsh-claim-check](https://github.com/PerryLink/dsh-claim-check) | [dsh-claim-verify](https://github.com/PerryLink/dsh-claim-verify) |
+| [dsh-test-kit](https://github.com/PerryLink/dsh-test-kit) | [dsh-test-harness](https://github.com/PerryLink/dsh-test-harness)（该包已弃用，建议 dsh-test-drive） |
+| [dsh-plugin-devtools](https://github.com/PerryLink/dsh-plugin-devtools) | [dsh-plugin-devtools-archive](https://github.com/PerryLink/dsh-plugin-devtools-archive)（已归档） |
+| [dsh-research-suite](https://github.com/PerryLink/dsh-research-suite) | [dsh-research-pack](https://github.com/PerryLink/dsh-research-pack) |
 
 ### 退役（3）
 
@@ -273,14 +277,14 @@ Phocinae（斑海豹）是独立的一条决策线：百 M 级非生成式模型
 
 ## 10. Research suite (catalog-only, 19)
 
-> 2026-11-08 发布的科研插件套件：已进 DSH Desktop Market catalog 与 `data/discovery.json`，但**未进** `dsh-kit/plugins.txt` 安装名册。它们不计入上文的 137 行；npm 名为 `@perrylink/dsh-claim-check` / `@perrylink/dsh-research-core` 的两个包使用 scope，其余为同名。
+> 2026-11-08 发布的科研插件套件：已进 DSH Desktop Market catalog 与 `data/discovery.json`，但**未进** `dsh-kit/plugins.txt` 安装名册。它们不计入上文的 137 行；这些包现已统一为不带 scope 的 npm 名，旧 scoped 包名均已弃用。
 
 标题的 19 是 npm 包数（18 个插件 + `dsh-research-core`）；加上数据仓 `dsh-research-bench` 共 20 个仓库，bench 不是第 20 个 npm 包。
 
 | 仓库 | 它做什么 · 关键差异 |
 |---|---|
 | [dsh-cite-verify](https://github.com/PerryLink/dsh-cite-verify) | 核验一条引用确实存在——并核验它的元数据是否正确。DOI / PMID / arXiv / BibTeX → 数据源自己的回答、逐字段核对、内容寻址的快照与 REP 证据记录。 |
-| [dsh-claim-check](https://github.com/PerryLink/dsh-claim-check) | 来源原文是否真的支持这条断言？逐字节、确定性、可复算：逐字片段、数字、带标签的数值、否定与限定。转述按 insufficient 处理，绝不报“支持”。 |
+| [dsh-claim-verify](https://github.com/PerryLink/dsh-claim-verify) | 来源原文是否真的支持这条断言？逐字节、确定性、可复算：逐字片段、数字、带标签的数值、否定与限定。转述按 insufficient 处理，绝不报“支持”。 |
 | [dsh-dataset-card](https://github.com/PerryLink/dsh-dataset-card) | 发布数据集时附上一份 Datasheet——并在发布前搞清楚个人数据在哪里。对 CSV/TSV/JSON/JSONL 做画像，按列名与脱敏值模式标记疑似 PII，拒绝把原始行存为证据。 |
 | [dsh-doc-anchor](https://github.com/PerryLink/dsh-doc-anchor) | 把 PDF / HTML / LaTeX / Markdown 文档变成可定位的证据。它不做阅读器、渲染或翻译——只提供坐标、不可变快照，以及一份任何人都能复核的证据记录。 |
 | [dsh-dmp](https://github.com/PerryLink/dsh-dmp) | 一份说得清数据放在哪里、谁能动、资助结束后如何处置的数据管理计划。十节脚手架，每节带提示语；检查个人数据与开放共享、最短保存期、备份、仓库/许可证/DOI。 |
