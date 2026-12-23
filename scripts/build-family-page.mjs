@@ -89,7 +89,7 @@ const html = `<!doctype html>
 ${out.join('\n')}
 </main>
 <footer class="foot"><p>Mirrored from <a href="https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md">PerryLink/PerryLink/FAMILY.md</a>; runtime/domain rows come from <a href="../family.json">family.json</a>. Apache-2.0.</p><p><a href="index.html">索引</a> · <a href="market.html">按任务浏览</a> · <a href="taxonomy.html">分类视图</a> · <a href="https://github.com/PerryLink/dsh-plugins">GitHub</a></p></footer>
-</body></html>
+<script src="assets/theme.js"></script></body></html>
 `;
 fs.writeFileSync(target, html);
 console.log(`build-family-page: wrote docs/family.html (${html.length} bytes) from docs/family.md`);

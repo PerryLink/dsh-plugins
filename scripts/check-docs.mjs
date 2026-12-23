@@ -50,11 +50,17 @@ for (const p of [...packages.packages, ...packages.suites]) {
   if (!fs.existsSync(sibling)) { skippedSiblings++; continue; }
   const pj = readJson(sibling);
   if (pj.version !== p.version) errors.push(`${p.name}: packages.json ${p.version} != package.json ${pj.version}`);
-  for (const f of ['README.md', 'README-zh.md', 'README-es.md', 'README-pt.md', 'README-hi.md']) {
+  for (const f of ['README.md', 'README-es.md', 'README-pt.md', 'README-hi.md']) {
     if (!fs.existsSync(path.join(projectRoot, p.dir, f))) errors.push(`${p.name}: missing ${f}`);
   }
+  if (
+    !fs.existsSync(path.join(projectRoot, p.dir, 'README-en.md')) &&
+    !fs.existsSync(path.join(projectRoot, p.dir, 'README-zh.md'))
+  ) {
+    errors.push(`${p.name}: missing README-en.md (or README-zh.md)`);
+  }
   const readme = read(path.join(projectRoot, p.dir, 'README.md'));
-  if (!readme.includes('dsh plugin --profile')) errors.push(`${p.name}: README has no install command`);
+  if (!/dsh plugin\s+(?:--profile\s+\S+\s+)?add\b/.test(readme)) errors.push(`${p.name}: README has no install command`);
   if (/\]\((fixtures\/|ACCEPTANCE\.csv)/.test(readme)) errors.push(`${p.name}: README still has a relative fixture link`);
 }
 

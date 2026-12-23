@@ -91,7 +91,7 @@ function apply(){
 for (const s of Object.values(selects)) s.addEventListener('change', apply);
 apply();
 </script>
-</body></html>
+<script src="assets/theme.js"></script></body></html>
 `;
 fs.writeFileSync(path.join(root, 'docs', 'taxonomy.html'), html);
 console.log(`wrote docs/taxonomy.html (${rows.length} rows)`);
@@ -133,7 +133,7 @@ ${relatedTools}
 <p class="note">Public/synthetic alpha family metadata. No customer evidence, no GA claim. Apache-2.0.</p>
 </main>
 <footer class="foot"><p><a href="../taxonomy.html">taxonomy</a> · <a href="../index.html">index</a> · <a href="../../TAXONOMY.md">TAXONOMY.md</a></p></footer>
-</body></html>
+<script src="../assets/theme.js"></script></body></html>
 `;
   fs.writeFileSync(path.join(familyDir, `${x.id}.html`), html);
 }
@@ -194,7 +194,7 @@ for (const name of pageNames) {
 <p class="note">安装：<code>dsh plugin --profile &lt;profile&gt; add ${esc(name)}</code></p>
 </main>
 <footer class="foot"><p><a href="../taxonomy.html">taxonomy</a> · <a href="../index.html">index</a> · <a href="../market.html">按任务浏览</a></p></footer>
-</body></html>
+<script src="../assets/theme.js"></script></body></html>
 `)
     console.log(`created docs/packages/${name}.html from the generic template`)
   }

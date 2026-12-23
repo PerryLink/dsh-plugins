@@ -133,9 +133,13 @@ const html = `<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DSH 插件市场 — 按任务浏览</title>
 <style>
-:root{--bg:#0d1117;--panel:#161b22;--line:#30363d;--text:#e6edf3;--muted:#8b949e;--accent:#58a6ff}
+:root{color-scheme:dark light;--bg:#0d1117;--panel:#161b22;--line:#30363d;--text:#e6edf3;--muted:#8b949e;--accent:#58a6ff;--tag-bg:#1f2937;--tag-fg:#c9d1d9;--frozen-bg:#3d2b1f;--frozen-fg:#f0b72f;--pack-bg:linear-gradient(135deg,#12261a,#161b22 60%);--pack-border:#2ea043;--pack-meta:#9fd6a8}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){color-scheme:light;--bg:#f6f8fa;--panel:#ffffff;--line:#d0d7de;--text:#1f2328;--muted:#59636e;--accent:#0969da;--tag-bg:#eef2f6;--tag-fg:#32383f;--frozen-bg:#fff8c5;--frozen-fg:#9a6700;--pack-bg:linear-gradient(135deg,#dafbe1,#ffffff 60%);--pack-border:#2da44e;--pack-meta:#1a7f37}}
+:root[data-theme="light"]{color-scheme:light;--bg:#f6f8fa;--panel:#ffffff;--line:#d0d7de;--text:#1f2328;--muted:#59636e;--accent:#0969da;--tag-bg:#eef2f6;--tag-fg:#32383f;--frozen-bg:#fff8c5;--frozen-fg:#9a6700;--pack-bg:linear-gradient(135deg,#dafbe1,#ffffff 60%);--pack-border:#2da44e;--pack-meta:#1a7f37}
+:root[data-theme="dark"]{color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+.theme-toggle{position:fixed;top:14px;right:16px;z-index:100;border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:999px;padding:4px 12px;font:inherit;font-size:12px;cursor:pointer}
 header{padding:40px 24px 16px;max-width:1120px;margin:0 auto}
 h1{margin:0 0 8px;font-size:30px}
 .sub{color:var(--muted);margin:0 0 20px}
@@ -153,13 +157,13 @@ h2 small{color:var(--muted);font-weight:400;font-size:13px}
 .card .en{margin:0;color:var(--muted);font-size:12px}
 .card .meta{margin:6px 0;font-size:12px;color:var(--muted)}
 .card .roles{color:var(--accent)}
-.tags span{display:inline-block;background:#1f2937;color:#c9d1d9;border-radius:6px;padding:1px 8px;font-size:12px;margin:2px 4px 0 0}
+.tags span{display:inline-block;background:var(--tag-bg);color:var(--tag-fg);border-radius:6px;padding:1px 8px;font-size:12px;margin:2px 4px 0 0}
 .pill{font-size:11px;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:middle}
-.pill.frozen{background:#3d2b1f;color:#f0b72f}
+.pill.frozen{background:var(--frozen-bg);color:var(--frozen-fg)}
 .pill.pack{background:#1a7f37;color:#fff;margin-left:8px}
-.card.pack{border-color:#2ea043;background:linear-gradient(135deg,#12261a,#161b22 60%)}
+.card.pack{border-color:var(--pack-border);background:var(--pack-bg)}
 .card.pack:hover{border-color:#3fb950}
-.card.pack .meta{color:#9fd6a8}
+.card.pack .meta{color:var(--pack-meta)}
 footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);font-size:13px}
 </style>
 </head>
@@ -195,6 +199,7 @@ q.addEventListener('input', () => {
   document.getElementById('empty').hidden = visible > 0
 })
 </script>
+<script src="assets/theme.js"></script>
 </body>
 </html>
 `
