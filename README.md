@@ -32,7 +32,7 @@
 dsh plugin --profile <profile> add dsh-ghg
 ```
 
-要求 DSH `>=0.2.1-rc.3 <0.3.0`、Node `>=24.9 <25`。
+要求 DSH `>=0.3.0-rc.4 <0.5.0-0`（含 `0.4.0-rc.1`）、Node `>=24.9 <25`。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugins-flow-v5-dark.svg">
