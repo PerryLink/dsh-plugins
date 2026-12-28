@@ -44,7 +44,7 @@ jobs:
         with:
           node-version: 24
       - name: Install DSH and pnpm
-        run: npm install -g @deepseek-ai/dsh@0.4.0-rc.1 pnpm@11.28.5
+        run: npm install -g @deepseek-ai/dsh@0.3.0-rc.5 pnpm@11.28.5
       - name: Install ${{ matrix.spec }} into a fresh profile
         shell: bash
         env:
