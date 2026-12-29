@@ -88,7 +88,7 @@ const html = `<!doctype html>
 <main class="wrap">
 ${out.join('\n')}
 </main>
-<footer class="foot"><p>Mirrored from <a href="https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md">PerryLink/PerryLink/FAMILY.md</a>; the 137-row install roster comes from <a href="../family.json">family.json</a>. Apache-2.0.</p><p><a href="index.html">索引</a> · <a href="market.html">按任务浏览</a> · <a href="taxonomy.html">分类视图</a> · <a href="https://github.com/PerryLink/dsh-plugins">GitHub</a></p></footer>
+<footer class="foot"><p>Mirrored from <a href="https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md">PerryLink/PerryLink/FAMILY.md</a>; the 322-row family roster comes from <a href="../family.json">family.json</a>. Apache-2.0.</p><p><a href="index.html">索引</a> · <a href="market.html">按任务浏览</a> · <a href="taxonomy.html">分类视图</a> · <a href="https://github.com/PerryLink/dsh-plugins">GitHub</a></p></footer>
 <script src="assets/theme.js"></script></body></html>
 `;
 fs.writeFileSync(target, html);

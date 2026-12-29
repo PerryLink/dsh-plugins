@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugins-hero-en-dark.webp">
-  <img src="docs/assets/dsh-plugins-hero-en-light.webp" width="100%" alt="dsh-plugins: PerryLink DSH प्लगइन परिवार का सूचकांक — README.md में 6 व्यावसायिक परिवारों में फैली 27 प्लगइन पंक्तियाँ और 2 सूट, साथ में packages.json (27 पैकेज + 2 सूट), family.json (137 पंक्तियाँ, 126 सक्रिय) और taxonomy.v1.json (91 आइटम) वर्ज़नित; दाईं ओर परिवार-वार पंक्ति संख्या और संस्करण के उदाहरण">
+  <img src="docs/assets/dsh-plugins-hero-en-light.webp" width="100%" alt="dsh-plugins: PerryLink DSH प्लगइन परिवार का सूचकांक — README.md में 6 व्यावसायिक परिवारों में फैली 27 प्लगइन पंक्तियाँ और 2 सूट, साथ में packages.json (27 पैकेज + 2 सूट), family.json (322 पंक्तियाँ, 311 सक्रिय) और taxonomy.v1.json (276 आइटम) वर्ज़नित; दाईं ओर परिवार-वार पंक्ति संख्या और संस्करण के उदाहरण">
 </picture>
 
 # PerryLink DSH डोमेन प्लगइन्स
@@ -18,7 +18,7 @@
 
 </div>
 
-> **Status: alpha / public-synthetic / partial / not counted / not GA.** पूरा परिवार-समूहन [FAMILY.md](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md) में है; चार-अक्ष कर-वर्गीकरण [TAXONOMY.md](TAXONOMY.md) में है; 137 पंक्तियों (126 सक्रिय) का फ़िल्टर करने योग्य दृश्य [taxonomy.html](docs/taxonomy.html) में है। यह सूचकांक केवल सार्वजनिक सिंथेटिक डेमो सूचीबद्ध करता है; कोई ग्राहक प्रमाण, ग्राहक डेटा या उत्पादन-तैयार होने का दावा नहीं। SKU-11/14 स्थायी रूप से DROP हैं।
+> **Status: alpha / public-synthetic / partial / not counted / not GA.** पूरा परिवार-समूहन [FAMILY.md](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md) में है; चार-अक्ष कर-वर्गीकरण [TAXONOMY.md](TAXONOMY.md) में है; 322 पंक्तियों (311 सक्रिय) का फ़िल्टर करने योग्य दृश्य [taxonomy.html](docs/taxonomy.html) में है। यह सूचकांक केवल सार्वजनिक सिंथेटिक डेमो सूचीबद्ध करता है; कोई ग्राहक प्रमाण, ग्राहक डेटा या उत्पादन-तैयार होने का दावा नहीं। SKU-11/14 स्थायी रूप से DROP हैं।
 
 6 व्यावसायिक परिवारों में संगठित 27 DSH डोमेन प्लगइन, सभी **बिना स्कोप के बेयर npm नाम** (`dsh-*`) पर।
 

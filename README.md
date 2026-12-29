@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugins-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-plugins-hero-zh-light.webp" width="100%" alt="dsh-plugins 横幅：PerryLink DSH 插件家族的索引 —— README.md 索引表 27 个插件行 + 2 个 suite、6 个业务族，packages.json 27 包 + 2 suite 与 family.json 137 行（126 active）、taxonomy.v1.json 91 items 同仓提交，右侧是各业务族行数与版本示例">
+  <img src="docs/assets/dsh-plugins-hero-zh-light.webp" width="100%" alt="dsh-plugins 横幅：PerryLink DSH 插件家族的索引 —— README.md 索引表 27 个插件行 + 2 个 suite、6 个业务族，packages.json 27 包 + 2 suite 与 family.json 322 行（311 active）、taxonomy.v1.json 276 items 同仓提交，右侧是各业务族行数与版本示例">
 </picture>
 
 # PerryLink DSH 领域插件
@@ -18,7 +18,7 @@
 
 </div>
 
-> **Status: alpha / public-synthetic / partial / not counted / not GA.** 全量家族分组见 [FAMILY.md](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md)；分类：四轴模型见 [TAXONOMY.md](TAXONOMY.md)；137 行（126 active）可筛选视图见 [taxonomy.html](docs/taxonomy.html)。 本索引只列公开合成演示；没有客户证据、客户数据或生产可用声明。SKU-11/14 永久 DROP。
+> **Status: alpha / public-synthetic / partial / not counted / not GA.** 全量家族分组见 [FAMILY.md](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md)；分类：四轴模型见 [TAXONOMY.md](TAXONOMY.md)；322 行（311 active）可筛选视图见 [taxonomy.html](docs/taxonomy.html)。 本索引只列公开合成演示；没有客户证据、客户数据或生产可用声明。SKU-11/14 永久 DROP。
 
 27 个 DSH 插件，全部使用**裸 npm 名**（`dsh-*`），按 6 个业务族组织。
 

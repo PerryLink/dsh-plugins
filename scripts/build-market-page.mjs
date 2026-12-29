@@ -13,6 +13,8 @@ import { fileURLToPath } from 'node:url'
 const here = path.dirname(fileURLToPath(import.meta.url))
 const root = path.resolve(here, '..')
 const family = JSON.parse(fs.readFileSync(path.join(root, 'family.json'), 'utf8'))
+const packagesDoc = JSON.parse(fs.readFileSync(path.join(root, 'packages.json'), 'utf8'))
+const packaged = new Set([...(packagesDoc.packages || []), ...(packagesDoc.suites || [])].map((p) => p.name))
 
 const FAMILIES = ['财务报销', '人力资源', '采购供应链', '法务合同', '质量生产', '关务物流', '行政办公', '教育培训', '医疗健康', '零售电商', '开发者工具']
 const FAMILY_SUB = {
@@ -46,7 +48,8 @@ const card = (item) => {
   const roles = (item.rolesZh || []).slice(0, 2).join(' · ')
   const status = item.status === 'frozen' ? '<span class="pill frozen">冻结</span>' : ''
   const npm = item.version ? `<code>${esc(item.version)}</code>` : ''
-  return `<a class="card" href="packages/${esc(item.id)}.html" data-search="${esc([zh, en, ...(item.tagsZh || []), ...(item.rolesZh || [])].join(' ').toLowerCase())}">
+  const href = packaged.has(item.id) ? `packages/${esc(item.id)}.html` : `family/${esc(item.id)}.html`
+  return `<a class="card" href="${href}" data-search="${esc([zh, en, ...(item.tagsZh || []), ...(item.rolesZh || [])].join(' ').toLowerCase())}">
   <h3>${esc(zh)}${status}</h3>
   <p class="en">${esc(en)}</p>
   <p class="meta">${npm}${roles ? ` <span class="roles">${esc(roles)}</span>` : ''}</p>

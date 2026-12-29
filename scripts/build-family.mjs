@@ -84,16 +84,16 @@ const mainlineMeta = {
 
 const items = [];
 for (const t of taxonomy.items) {
-  const installScope = t.collection === 'domain-ops'
+  const installScope = t.installScope ?? (t.collection === 'domain-ops'
     ? 'domain'
     : t.collection === 'compliance'
       ? (t.roster === false ? 'catalog-only' : 'mainline-opt-in')
-      : (t.collection === 'infrastructure' ? 'infrastructure' : 'catalog-only');
+      : (t.collection === 'infrastructure' ? 'infrastructure' : 'catalog-only'));
   items.push({
     ...t,
     repo: t.repo ?? `PerryLink/${t.id}`,
     npm: t.npm ?? t.id,
-    source: 'taxonomy.v1.json',
+    source: t.source ?? 'taxonomy.v1.json',
     installScope,
   });
 }
@@ -177,11 +177,13 @@ for (const item of items) {
   byCategory[item.category].push(item.id);
   byArchetype[item.archetype].push(item.id);
 }
+const collectionCounts = {};
+for (const item of items) collectionCounts[item.collection] = (collectionCounts[item.collection] || 0) + 1;
 const family = {
   schemaVersion: '1.0.0-draft',
-  updated: '2026-11-01',
+  updated: '2026-12-29',
   status: 'proposal',
-  scope: '126-row working roster: 92 family mainline rows (39 default + 53 opt-in) + 9 newer compliance tools + 17 domain packages/suites + dsh-provider-params + dsh-community-bench + 3 retired + 3 infrastructure rows.',
+  scope: `${items.length}-row working roster: ${collectionCounts.mainline || 0} mainline, ${collectionCounts.compliance || 0} compliance, ${collectionCounts['domain-ops'] || 0} domain-ops, ${collectionCounts.infrastructure || 0} infrastructure, ${collectionCounts.submitted || 0} submitted public packages (official-market-submission/submissions.json, 2026-12-29).`,
   counts: {
     total: items.length,
     active: items.filter((x) => x.status === 'active').length,

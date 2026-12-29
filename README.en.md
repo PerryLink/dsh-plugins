@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugins-hero-en-dark.webp">
-  <img src="docs/assets/dsh-plugins-hero-en-light.webp" width="100%" alt="dsh-plugins: the index of the PerryLink DSH plugin family — 27 plugin rows and 2 suites across 6 business families in README.md, with packages.json (27 packages + 2 suites), family.json (137 rows, 126 active) and taxonomy.v1.json (91 items) committed beside it; the right side lists family row counts and version examples">
+  <img src="docs/assets/dsh-plugins-hero-en-light.webp" width="100%" alt="dsh-plugins: the index of the PerryLink DSH plugin family — 27 plugin rows and 2 suites across 6 business families in README.md, with packages.json (27 packages + 2 suites), family.json (322 rows, 311 active) and taxonomy.v1.json (276 items) committed beside it; the right side lists family row counts and version examples">
 </picture>
 
 # PerryLink DSH domain plugins
@@ -18,7 +18,7 @@
 
 </div>
 
-> **Status: alpha / public-synthetic / partial / not counted / not GA.** The full family grouping lives in [FAMILY.md](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md); the four-axis taxonomy is in [TAXONOMY.md](TAXONOMY.md); a filterable view of 137 rows (126 active) is in [taxonomy.html](docs/taxonomy.html). This index lists public synthetic demos only; there is no customer evidence, customer data or production-ready claim. SKU-11/14 are permanently DROPped.
+> **Status: alpha / public-synthetic / partial / not counted / not GA.** The full family grouping lives in [FAMILY.md](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md); the four-axis taxonomy is in [TAXONOMY.md](TAXONOMY.md); a filterable view of 322 rows (311 active) is in [taxonomy.html](docs/taxonomy.html). This index lists public synthetic demos only; there is no customer evidence, customer data or production-ready claim. SKU-11/14 are permanently DROPped.
 
 27 DSH domain plugins, all under **bare npm names** (`dsh-*`), organised into 6 business families.
 

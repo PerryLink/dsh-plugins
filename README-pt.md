@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugins-hero-en-dark.webp">
-  <img src="docs/assets/dsh-plugins-hero-en-light.webp" width="100%" alt="dsh-plugins: o índice da família de plugins DSH da PerryLink — 27 linhas de plugins e 2 suítes distribuídas em 6 famílias de negócio no README.md, junto com packages.json (27 pacotes + 2 suítes), family.json (137 linhas, 126 ativas) e taxonomy.v1.json (91 itens) versionados ao lado; à direita, o número de linhas por família e exemplos de versão">
+  <img src="docs/assets/dsh-plugins-hero-en-light.webp" width="100%" alt="dsh-plugins: o índice da família de plugins DSH da PerryLink — 27 linhas de plugins e 2 suítes distribuídas em 6 famílias de negócio no README.md, junto com packages.json (27 pacotes + 2 suítes), family.json (322 linhas, 311 ativas) e taxonomy.v1.json (276 itens) versionados ao lado; à direita, o número de linhas por família e exemplos de versão">
 </picture>
 
 # Plugins de domínio DSH da PerryLink
@@ -18,7 +18,7 @@
 
 </div>
 
-> **Status: alpha / public-synthetic / partial / not counted / not GA.** O agrupamento completo por famílias está em [FAMILY.md](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md); a taxonomia de quatro eixos está em [TAXONOMY.md](TAXONOMY.md); uma visão filtrável de 137 linhas (126 ativas) está em [taxonomy.html](docs/taxonomy.html). Este índice lista apenas demos sintéticas públicas; não há evidência de clientes, dados de clientes nem alegação de prontidão para produção. SKU-11/14 estão permanentemente DROP.
+> **Status: alpha / public-synthetic / partial / not counted / not GA.** O agrupamento completo por famílias está em [FAMILY.md](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md); a taxonomia de quatro eixos está em [TAXONOMY.md](TAXONOMY.md); uma visão filtrável de 322 linhas (311 ativas) está em [taxonomy.html](docs/taxonomy.html). Este índice lista apenas demos sintéticas públicas; não há evidência de clientes, dados de clientes nem alegação de prontidão para produção. SKU-11/14 estão permanentemente DROP.
 
 27 plugins de domínio DSH, todos com **nomes npm sem escopo** (`dsh-*`), organizados em 6 famílias de negócio.
 

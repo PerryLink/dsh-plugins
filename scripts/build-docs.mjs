@@ -26,7 +26,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 const categories = new Map(tax.categories.map((x) => [x.id, x]));
 const archetypes = new Map(tax.archetypes.map((x) => [x.id, x]));
 const collections = new Map(tax.collections.map((x) => [x.id, x]));
-const order = ['mainline', 'compliance', 'domain-ops', 'infrastructure'];
+const order = ['mainline', 'compliance', 'domain-ops', 'infrastructure', 'submitted'];
 const rows = [...family.items].sort((a, b) =>
   (order.indexOf(a.collection) - order.indexOf(b.collection)) ||
   String(a.category).localeCompare(String(b.category)) ||

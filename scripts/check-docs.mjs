@@ -156,7 +156,7 @@ if (family.counts.retired !== 3) errors.push(`family.json: expected 3 retired, g
 const scopeCounts = {};
 for (const item of family.items) scopeCounts[item.installScope] = (scopeCounts[item.installScope] || 0) + 1;
 const domainExpected = taxonomy.items.filter((i) => i.collection === 'domain-ops').length
-const expectedScopes = { 'mainline-default':39, 'mainline-opt-in':53, 'catalog-only':10, domain:domainExpected, 'excluded-retired':3, infrastructure:3 };
+const expectedScopes = { 'mainline-default':39, 'mainline-opt-in':53, 'catalog-only':10, domain:domainExpected, 'excluded-retired':3, infrastructure:3, 'public-catalog':185 };
 for (const [k, v] of Object.entries(expectedScopes)) if (scopeCounts[k] !== v) errors.push(`family.json: installScope ${k} ${scopeCounts[k]} != ${v}`);
 
 
