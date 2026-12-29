@@ -6706,5 +6706,5 @@
       "taskFamilyZh": "开发者工具"
     }
   ],
-  "scope": "Phase 2 seed: 62 compliance tools, 15 domain plugins, 2 domain suites, and 185 public packages from official-market-submission/submissions.json (2026-12-29). Mainline and infrastructure collections remain projected by scripts/build-family.mjs."
+  "scope": "Phase 2 seed: 62 compliance tools, 27 domain packages + 2 domain suites (29 domain-ops rows), and 185 public packages from official-market-submission/submissions.json (2026-12-29). Mainline and infrastructure collections remain projected by scripts/build-family.mjs."
 }
