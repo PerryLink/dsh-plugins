@@ -8,7 +8,7 @@
  *
  * This is deliberately a projection, not a second source of truth:
  *   - domain/compliance items come from taxonomy.v1.json;
- *   - the 39 mainline install specs come from dsh-kit/plugins.txt;
+ *   - the 39 mainline install specs come from perrylink-dsh-kit/plugins.txt;
  *   - the frozen/retired/support rows are the documented edge set below.
  *   - versions are never authored here: syncVersions() overlays packages.json
  *     onto taxonomy.v1.json (and family.json) before the projection runs.
@@ -113,7 +113,7 @@ for (const id of mainline) {
     release: 'stable',
     npm: scoped.get(id) ?? id,
     repo: id === 'dsh-laya' ? 'laya-family/dsh-laya' : `PerryLink/${id}`,
-    source: 'dsh-kit/plugins.txt',
+    source: 'perrylink-dsh-kit/plugins.txt',
     installScope: 'mainline-default',
     mappingConfidence: 'reviewed',
   });
@@ -124,15 +124,15 @@ const edge = [
   ['dsh-background-agents', 'mainline', 'workflow', 'runtime', ['agents'], 'retired', 'PerryLink/dsh-background-agents'],
   ['dsh-session-pin', 'mainline', 'interface', 'ui', ['sessions'], 'retired', 'PerryLink/dsh-session-pin'],
   ['dsh-team-rooms', 'mainline', 'workflow', 'runtime', ['agents'], 'retired', 'PerryLink/dsh-team-rooms'],
-  ['dsh-kit', 'infrastructure', 'platform', 'catalog', ['install'], 'active', 'PerryLink/dsh-kit'],
+  ['perrylink-dsh-kit', 'infrastructure', 'platform', 'catalog', ['install'], 'active', 'PerryLink/dsh-kit'],
   ['dsh-catalog', 'infrastructure', 'platform', 'catalog', ['market'], 'active', 'PerryLink/dsh-catalog'],
   ['dsh-certification', 'infrastructure', 'platform', 'catalog', ['certification'], 'active', 'PerryLink/dsh-certification'],
 ];
 for (const [id, collection, category, archetype, domains, status, repo] of edge) {
   items.push({
-    id, kind: id.startsWith('dsh-kit') || id === 'dsh-catalog' || id === 'dsh-certification' ? 'infrastructure' : 'plugin',
+    id, kind: id.startsWith('perrylink-dsh-kit') || id === 'dsh-catalog' || id === 'dsh-certification' ? 'infrastructure' : 'plugin',
     collection, category, archetype, domains, status, release: status === 'retired' ? 'retired' : 'stable',
-    npm: id === 'dsh-certification' ? null : id === 'dsh-kit' ? 'perrylink-dsh-kit' : id, repo, source: 'documented edge set',
+    npm: id === 'dsh-certification' ? null : id, repo, source: 'documented edge set',
     installScope: status === 'retired' ? 'excluded-retired' : (collection === 'infrastructure' ? 'infrastructure' : 'catalog-only'),
   });
 }

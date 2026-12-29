@@ -1,10 +1,10 @@
-# Vendored snapshot of dsh-kit `plugins.txt` (origin/main).
+# Vendored snapshot of perrylink-dsh-kit `plugins.txt` (origin/main).
 # Source: https://github.com/PerryLink/dsh-kit/blob/main/plugins.txt
 # Commit: 48e6a85a54e949451b563bbe494c096034ec04c8 (2026-11-08T19:20:00+08:00)
 # Upstream sha256: 75424f3c1c404f458029c6d521c2f5ba28b2aa0df5270a7d7caf902e42cf00b3
 # 96 install specs: 43 default + 53 opt-in. Comment/blank lines are ignored by
 # scripts/build-docs.mjs and scripts/check-docs.mjs; only spec lines are counted.
-# Refresh: git -C <dsh-kit> show origin/main:plugins.txt > data/kit-plugins.txt
+# Refresh: git -C <perrylink-dsh-kit> show origin/main:plugins.txt > data/kit-plugins.txt
 # PerryLink DSH plugin roster — the single source of truth for install-all.sh,
 # install-all.ps1 and scripts/check-parity.mjs (which also holds README.md's
 # numbers and its family table to this file).

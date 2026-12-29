@@ -6,7 +6,7 @@
  * Version numbers are not read from family.json: syncVersions() overwrites
  * them (and README.md / docs/index.html) from packages.json before rendering.
  * The "Mainline family" block is generated from data/kit-plugins.txt, the
- * vendored dsh-kit plugins.txt snapshot, so its count is never typed by hand.
+ * vendored perrylink-dsh-kit plugins.txt snapshot, so its count is never typed by hand.
  *
  * Usage: node scripts/build-docs.mjs
  */
@@ -57,7 +57,7 @@ const html = `<!doctype html>
 <main class="wrap">
 <h1>DSH family taxonomy</h1>
 <p class="lead">${family.counts.total} rows · ${family.counts.active} active · ${family.counts.frozen} frozen · ${family.counts.retired} retired. One primary category, one archetype, optional domain tags.</p>
-<p class="note">This is a proposal view. It does not replace <a href="https://github.com/PerryLink/dsh-kit">dsh-kit</a> install semantics or any package's own README. Source: <a href="../family.json">family.json</a> · <a href="../TAXONOMY.md">TAXONOMY.md</a>.</p>
+<p class="note">This is a proposal view. It does not replace <a href="https://github.com/PerryLink/dsh-kit">perrylink-dsh-kit</a> install semantics or any package's own README. Source: <a href="../family.json">family.json</a> · <a href="../TAXONOMY.md">TAXONOMY.md</a>.</p>
 <div class="filters">
 <label>Collection <select id="f-collection"><option value="">all</option>${option([...new Set(rows.map((x) => x.collection))], (v) => collections.get(v)?.id ?? v)}</select></label>
 <label>Category <select id="f-category"><option value="">all</option>${option([...new Set(rows.map((x) => x.category))].sort(), catLabel)}</select></label>
@@ -142,7 +142,7 @@ console.log(`wrote docs/family (${rows.length} pages)`);
 // Refresh the "Mainline family" block embedded in every published package
 // page. The rest of each page (including the domain-family block above it) is
 // hand-curated; check-docs.mjs verifies that block's counts. This block is
-// generated from the vendored dsh-kit plugins.txt roster, so its
+// generated from the vendored perrylink-dsh-kit plugins.txt roster, so its
 // "N current install specs" number is the actual spec-line count.
 const readSpecs = (file) => fs.readFileSync(path.join(root, file), 'utf8')
   .split(/\r?\n/)

@@ -59,7 +59,6 @@
     "dsh-import-customs-check",
     "dsh-industry-research",
     "dsh-invoice-ledger",
-    "dsh-kit",
     "dsh-labor-contract",
     "dsh-lawcite-adapter",
     "dsh-laya",
@@ -125,7 +124,8 @@
     "dsh-tender-requirements",
     "dsh-test-drive",
     "dsh-travel-recon",
-    "dsh-warranty-calc"
+    "dsh-warranty-calc",
+    "perrylink-dsh-kit"
   ],
   "frozen": [
     "dsh-autotier",

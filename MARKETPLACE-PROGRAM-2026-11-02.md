@@ -36,7 +36,7 @@
 | `mainline-default` | 39 | 一键安装默认带 |
 | `domain` | 17 | 15 个 domain 包 + 2 个 suite |
 | `catalog-only` | 10 | 只在 catalog 收录 |
-| `infrastructure` | 3 | dsh-kit / dsh-catalog / dsh-plugin-certification |
+| `infrastructure` | 3 | perrylink-dsh-kit / dsh-catalog / dsh-plugin-certification |
 | `excluded-retired` | 3 | 已退役 |
 
 按类别：compliance 59、business-ops 13、developer-tools 10、workflow 10、integrations 5、interface 5、其余 23。
@@ -60,7 +60,7 @@
 | 15 个 domain 包 npm 月下载 | **0**（逐个查） | 无人使用 |
 | 12 个 domain 仓 star/fork/watcher/issue | **0** | 无外部感知 |
 | checker 月下载（抽样） | 1,571 / 1,789 / 1,666 | **真实需求在 checker 线** |
-| `dsh-kit` 月下载 | 111 | 安装器被少量使用 |
+| `perrylink-dsh-kit` 月下载 | 111 | 安装器被少量使用 |
 | `dsh-catalog` 月下载 | 64 | 市场数据几乎无人消费 |
 | 产品内可发现性 | **0** | 宿主无内置索引源；我们没有 format 1 index |
 

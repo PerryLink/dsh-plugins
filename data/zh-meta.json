@@ -2113,22 +2113,6 @@
       "通用"
     ]
   },
-  "dsh-kit": {
-    "nameZh": "一键安装合集",
-    "tags": [
-      "安装",
-      "合集",
-      "入门",
-      "打包"
-    ],
-    "taskFamily": "开发者工具",
-    "roles": [
-      "研发工程师"
-    ],
-    "industries": [
-      "通用"
-    ]
-  },
   "dsh-catalog": {
     "nameZh": "应用目录清单",
     "tags": [
@@ -2382,6 +2366,22 @@
     "roles": [
       "研发工程师",
       "插件作者"
+    ],
+    "industries": [
+      "通用"
+    ]
+  },
+  "perrylink-dsh-kit": {
+    "nameZh": "一键安装合集",
+    "tags": [
+      "安装",
+      "合集",
+      "入门",
+      "打包"
+    ],
+    "taskFamily": "开发者工具",
+    "roles": [
+      "研发工程师"
     ],
     "industries": [
       "通用"

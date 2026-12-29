@@ -27,7 +27,7 @@
     },
     {
       "id": "infrastructure",
-      "description": "dsh-kit, dsh-catalog, certification and portal.",
+      "description": "perrylink-dsh-kit, dsh-catalog, certification and portal.",
       "seeded": false
     }
   ],
@@ -1683,7 +1683,7 @@
       "suite": null,
       "version": "0.1.0",
       "roster": false,
-      "rosterNote": "Catalog-only; not in dsh-kit/plugins.txt. Install the exact npm package or use the compliance workflow."
+      "rosterNote": "Catalog-only; not in perrylink-dsh-kit/plugins.txt. Install the exact npm package or use the compliance workflow."
     },
     {
       "id": "dsh-canteen-retention-check",
@@ -1707,7 +1707,7 @@
       "suite": null,
       "version": "0.2.0",
       "roster": false,
-      "rosterNote": "Catalog-only; not in dsh-kit/plugins.txt. Install the exact npm package or use the compliance workflow."
+      "rosterNote": "Catalog-only; not in perrylink-dsh-kit/plugins.txt. Install the exact npm package or use the compliance workflow."
     },
     {
       "id": "dsh-construction-doc-check",
@@ -1730,7 +1730,7 @@
       "suite": null,
       "version": "0.1.1",
       "roster": false,
-      "rosterNote": "Catalog-only; not in dsh-kit/plugins.txt. Install the exact npm package or use the compliance workflow."
+      "rosterNote": "Catalog-only; not in perrylink-dsh-kit/plugins.txt. Install the exact npm package or use the compliance workflow."
     },
     {
       "id": "dsh-excel-reconcile",
@@ -1753,7 +1753,7 @@
       "suite": null,
       "version": "0.1.1",
       "roster": false,
-      "rosterNote": "Catalog-only; not in dsh-kit/plugins.txt. Install the exact npm package or use the compliance workflow."
+      "rosterNote": "Catalog-only; not in perrylink-dsh-kit/plugins.txt. Install the exact npm package or use the compliance workflow."
     },
     {
       "id": "dsh-invoice-ledger",
@@ -1776,7 +1776,7 @@
       "suite": null,
       "version": "0.1.0",
       "roster": false,
-      "rosterNote": "Catalog-only; not in dsh-kit/plugins.txt. Install the exact npm package or use the compliance workflow."
+      "rosterNote": "Catalog-only; not in perrylink-dsh-kit/plugins.txt. Install the exact npm package or use the compliance workflow."
     },
     {
       "id": "dsh-payroll-audit",
@@ -1800,7 +1800,7 @@
       "suite": null,
       "version": "0.1.0",
       "roster": false,
-      "rosterNote": "Catalog-only; not in dsh-kit/plugins.txt. Install the exact npm package or use the compliance workflow."
+      "rosterNote": "Catalog-only; not in perrylink-dsh-kit/plugins.txt. Install the exact npm package or use the compliance workflow."
     },
     {
       "id": "dsh-safety-ledger-check",
@@ -1824,7 +1824,7 @@
       "suite": null,
       "version": "0.1.0",
       "roster": false,
-      "rosterNote": "Catalog-only; not in dsh-kit/plugins.txt. Install the exact npm package or use the compliance workflow."
+      "rosterNote": "Catalog-only; not in perrylink-dsh-kit/plugins.txt. Install the exact npm package or use the compliance workflow."
     },
     {
       "id": "dsh-table-ingest",
@@ -1847,7 +1847,7 @@
       "suite": null,
       "version": "0.2.0",
       "roster": false,
-      "rosterNote": "Catalog-only; not in dsh-kit/plugins.txt. Install the exact npm package or use the compliance workflow."
+      "rosterNote": "Catalog-only; not in perrylink-dsh-kit/plugins.txt. Install the exact npm package or use the compliance workflow."
     },
     {
       "id": "dsh-tender-requirements",
@@ -1870,7 +1870,7 @@
       "suite": null,
       "version": "0.2.0",
       "roster": false,
-      "rosterNote": "Catalog-only; not in dsh-kit/plugins.txt. Install the exact npm package or use the compliance workflow."
+      "rosterNote": "Catalog-only; not in perrylink-dsh-kit/plugins.txt. Install the exact npm package or use the compliance workflow."
     },
     {
       "id": "dsh-finops-suite",

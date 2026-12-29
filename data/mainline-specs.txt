@@ -1,5 +1,5 @@
-# Mainline install specs copied from dsh-kit/plugins.txt (39, checkers excluded).
-# Keep this file in sync when dsh-kit/plugins.txt changes.
+# Mainline install specs copied from perrylink-dsh-kit/plugins.txt (39, checkers excluded).
+# Keep this file in sync when perrylink-dsh-kit/plugins.txt changes.
 dsh-auto-review
 dsh-autotier
 dsh-budget

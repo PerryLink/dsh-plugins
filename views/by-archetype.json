@@ -26,8 +26,8 @@
     "dsh-catalog",
     "dsh-cert-mcp",
     "dsh-certification",
-    "dsh-kit",
-    "dsh-scaffold"
+    "dsh-scaffold",
+    "perrylink-dsh-kit"
   ],
   "checker": [
     "dsh-aqua-input-check",
