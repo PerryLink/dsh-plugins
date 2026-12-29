@@ -435,8 +435,8 @@
       },
       "versions": [
         {
-          "version": "3.0.12",
-          "publishTimestamp": 1798388710,
+          "version": "3.0.14",
+          "publishTimestamp": 1798542547,
           "source": {
             "type": "npm",
             "registry": "https://registry.npmjs.org"
@@ -669,35 +669,6 @@
         {
           "version": "0.10.10",
           "publishTimestamp": 1798415800,
-          "source": {
-            "type": "npm",
-            "registry": "https://registry.npmjs.org"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-kit",
-      "title": {
-        "en": "dsh-kit",
-        "zh": "一键安装合集"
-      },
-      "author": "PerryLink",
-      "homepage": "https://github.com/PerryLink/dsh-kit",
-      "repository": {
-        "url": "https://github.com/PerryLink/dsh-kit"
-      },
-      "metadata": {
-        "category": "developer",
-        "labels": [
-          "opt-in",
-          "active"
-        ]
-      },
-      "versions": [
-        {
-          "version": "0.2.1",
-          "publishTimestamp": 1786854527,
           "source": {
             "type": "npm",
             "registry": "https://registry.npmjs.org"
@@ -1015,8 +986,8 @@
       },
       "versions": [
         {
-          "version": "0.6.2",
-          "publishTimestamp": 1798392326,
+          "version": "0.6.4",
+          "publishTimestamp": 1798542473,
           "source": {
             "type": "npm",
             "registry": "https://registry.npmjs.org"
