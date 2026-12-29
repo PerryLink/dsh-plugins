@@ -84,11 +84,11 @@ while (i < lines.length) {
 const html = `<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Full family index — PerryLink DSH family</title><link rel="stylesheet" href="assets/style.css"></head>
-<body><header class="top"><a href="index.html">PerryLink DSH 领域插件</a><span class="badge">full family · 2026-11-04</span><a class="badge" href="taxonomy.html">分类视图 →</a><a class="badge" href="https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md">源文件</a></header>
+<body><header class="top"><a href="index.html">PerryLink DSH 领域插件</a><span class="badge">full family · 2026-12-29</span><a class="badge" href="taxonomy.html">分类视图 →</a><a class="badge" href="https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md">源文件</a></header>
 <main class="wrap">
 ${out.join('\n')}
 </main>
-<footer class="foot"><p>Mirrored from <a href="https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md">PerryLink/PerryLink/FAMILY.md</a>; runtime/domain rows come from <a href="../family.json">family.json</a>. Apache-2.0.</p><p><a href="index.html">索引</a> · <a href="market.html">按任务浏览</a> · <a href="taxonomy.html">分类视图</a> · <a href="https://github.com/PerryLink/dsh-plugins">GitHub</a></p></footer>
+<footer class="foot"><p>Mirrored from <a href="https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md">PerryLink/PerryLink/FAMILY.md</a>; the 137-row install roster comes from <a href="../family.json">family.json</a>. Apache-2.0.</p><p><a href="index.html">索引</a> · <a href="market.html">按任务浏览</a> · <a href="taxonomy.html">分类视图</a> · <a href="https://github.com/PerryLink/dsh-plugins">GitHub</a></p></footer>
 <script src="assets/theme.js"></script></body></html>
 `;
 fs.writeFileSync(target, html);
